@@ -1,0 +1,7 @@
+pandas
+matplotlib
+jupyter
+scikit-learn
+openpyxl
+torch
+transformers
